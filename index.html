@@ -57,80 +57,15 @@
           <button class="btn-book">
             Book <i class="fa-regular fa-circle-down"></i>
           </button>
-          <button class="login-btn">Login/Signup</button>
+          <button class="login-btn">
+            <a href="login.html">Login/Signup</a>
+          </button>
         </div>
       </nav>
 
       <div class="form-popup">
         <button class="btn btn-register">New to AutoConnect?</button>
         <button class="btn btn-login">Already Registerd?</button>
-
-        <div class="form-box login">
-          <div class="form-content">
-            <h2>LOGIN</h2>
-            <form action="/login" method="post">
-              <div class="input-field">
-                <input type="text" required autofocus />
-                <label>Email</label>
-              </div>
-              <div class="input-field">
-                <input type="password" required />
-                <label>Password</label>
-              </div>
-              <a href="/forgotpass" class="forgot-pass-link"
-                >Forgot password?</a
-              >
-              <button type="submit">Log In</button>
-            </form>
-            <div class="bottom-link">
-              Don't have an account?
-              <a href="#" id="signup-link">Signup</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="form-box signup">
-          <form id="form" action="/register" method="post">
-            <h1>REGISTER</h1>
-            <div class="input-control">
-              <label for="firstname">First Name</label>
-              <input
-                id="firstname"
-                name="firstname"
-                type="text"
-                required
-                autofocus
-              />
-              <div class="error"></div>
-            </div>
-            <div class="input-control">
-              <label for="lastname">Last Name</label>
-              <input id="lastname" name="lastname" type="text" required />
-              <div class="error"></div>
-            </div>
-            <div class="input-control">
-              <label for="email">Email</label>
-              <input id="email" name="email" type="text" required />
-              <div class="error"></div>
-            </div>
-            <div class="input-control">
-              <label for="password">Password</label>
-              <input id="password" name="password" type="password" required />
-              <div class="error"></div>
-            </div>
-            <div class="input-control">
-              <label for="password2">Confirm Password</label>
-              <input id="password2" name="password2" type="password" required />
-              <div class="error"></div>
-            </div>
-            <button type="submit">Sign Up</button>
-
-            <div class="bottom-link">
-              Already have an account?
-              <a href="#" id="login-link">Login</a>
-            </div>
-          </form>
-        </div>
       </div>
 
       <div class="booking">
