@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Car Hire</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css"
+      integrity="sha512-+4zCK9k+qNFUR5X+cKL9EIR+ZOhtIloNl9GIKS57V1MyNsYpYcUrUeQc9vNfzsWfV28IaLL3i96P9sdNyeRssA=="
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bangers&family=Carter+One&family=Nunito+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script
+      src="https://kit.fontawesome.com/333a9a021c.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+
+<div class="booking">
+        <div class="progress">
+          <div>
+            <p class="progress-number">1</p>
+            <p>Date</p>
+          </div>
+          <div>
+            <p class="progress-number">2</p>
+            <p>Vehicles</p>
+          </div>
+          <div>
+            <p class="progress-number">3</p>
+            <p>Features</p>
+          </div>
+          <div>
+            <p class="progress-number">4</p>
+            <p>Customer</p>
+          </div>
+          <div>
+            <p class="progress-number">5</p>
+            <p>Confirm</p>
+          </div>
+          <div>
+            <p class="progress-number">6</p>
+            <p>Payments</p>
+          </div>
+        </div>
+
+        <div>
+          <form action="" class="booking-contents">
+            <div class="date-disp">
+              <label for="pickup">Pickup Date</label>
+              <input type="date" id="pickup" />
+            </div>
+            <div class="date-disp">
+              <label for="pickup-time">Pickup Time</label>
+              <input type="time" id="pickup-time" />
+            </div>
+            <div class="date-disp">
+              <label for="return">Return Date</label>
+              <input type="date" id="return" />
+            </div>
+            <div class="date-disp">
+              <label for="return-time">Return Time</label>
+              <input type="time" id="return-time" />
+            </div>
+            <div class="date-disp">
+              <label for="return-time">Return Time</label>
+              <input type="time" id="return-time" />
+            </div>
+            <div class="date-disp">
+              <label for="return-time">Return Time</label>
+              <input type="time" id="return-time" />
+            </div>
+          </form>
+        </div>
+
+        <button>Next Step</button>
+      </div>

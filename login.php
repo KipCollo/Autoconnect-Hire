@@ -32,36 +32,7 @@
 
   <body>
     <header>
-      <nav class="navbar">
-        <a href="/" class="logo">
-          <img src="images/Hire icon.png" alt="logo" width="50" height="50" />
-          <h2>CarHire</h2>
-        </a>
-
-        <ul class="links">
-          <span class="close-btn"><i class="fa fa-times"></i></span>
-          <li>
-            <a href="/"><i class="fa-regular fa-house"></i> Home</a>
-          </li>
-          <li>
-            <a href="#"><i class="fa fa-car"></i>Vehicles</a>
-          </li>
-          <li>
-            <a href="#"><i class="fa fa-location-dot"></i>Locations</a>
-          </li>
-          <li><a href="/about.html">About</a></li>
-          <li><a href="/contactus.html">contactUs</a></li>
-        </ul>
-
-        <div>
-          <button class="btn-book">
-            Book <i class="fa-regular fa-circle-down"></i>
-          </button>
-          <button class="login-btn">
-            <a href="login.html">Login/Signup</a>
-          </button>
-        </div>
-      </nav>
+      <?php include 'navbar.php' ?>
 
       <div class="form-popup">
         <button class="btn btn-register">New to AutoConnect?</button>
